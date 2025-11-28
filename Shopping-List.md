@@ -1,0 +1,2 @@
+- Long USB C cable or USB A M-F extension cable (for Zed Camera)
+- cheap IMU for testing
